@@ -16,6 +16,7 @@ tags: [fitness, workout-logging, training-plans, statistics, llm, openapi, i18n,
 repo: https://github.com/MaksZiem/workout-tracker
 demo: https://workout-tracker.zmax-dev.pl
 apiDocs: https://api.workout-tracker.zmax-dev.pl/api/docs
+online: false
 quality:
   tests: 63
   kinds: [unit]
